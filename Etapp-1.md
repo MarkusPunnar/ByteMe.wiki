@@ -11,3 +11,17 @@
 | Agregeeritud andmete esitamine | 3. | 1.4p |
 | Andmebaasi andmete esitamine  | 3. | 1.4p |
 | Javascript-ga lehel muudatuste tegemine | 3. | 1.4p |
+
+### XML-põhiste keelte kooskasutus
+
+Kasutame projektis ThymeLeaf template enginet.
+
+### Andmete salvestamine andmebaasi
+
+INSERT päringut sisaldavat koodi saab näha [siit](https://github.com/MarkusPunnar/ByteMe/blob/master/src/main/java/byteMe/services/RoomRepository.java#L12).
+
+### Agregeeritud andmete esitamine
+
+### Andmebaasi andmete esitamine
+
+### Javascript-ga lehel muudatuste tegemine
