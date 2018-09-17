@@ -11,6 +11,7 @@
 | Agregeeritud andmete esitamine | 3. | 1.4p |
 | Andmebaasi andmete esitamine  | 3. | 1.4p |
 | Javascript-ga lehel muudatuste tegemine | 3. | 1.4p |
+| Veebilehel sisu esitamine kaardil | 4. | 4.8p |
 
 ### XML-põhiste keelte kooskasutus
 
@@ -31,3 +32,7 @@ SELECT päringut, kus on kasutatud JOINi, saab näha [siit](https://github.com/M
 ### Javascript-ga lehel muudatuste tegemine
 
 Skript, mida jooksutatakse createroom.html lehel, on [siin](https://github.com/MarkusPunnar/ByteMe/blob/master/src/main/resources/static/scripts/create.js).
+
+### Veebilehel sisu esitamine kaardil
+
+About lehel esitatakse kaardil J.Liivi 2 asukohta.
