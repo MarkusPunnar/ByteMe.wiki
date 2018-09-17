@@ -13,6 +13,7 @@
 | Javascript-ga lehel muudatuste tegemine | 3. | 1.4p |
 | Veebilehel sisu esitamine kaardil | 4. | 4.8p |
 | SSL kasutamine | 5. | 10.8p |
+| Kokku | | 37.6p |
 
 ### XML-põhiste keelte kooskasutus
 
