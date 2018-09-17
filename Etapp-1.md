@@ -11,6 +11,7 @@
 | Agregeeritud andmete esitamine | 3. | 1.4p |
 | Andmebaasi andmete esitamine  | 3. | 1.4p |
 | Javascript-ga lehel muudatuste tegemine | 3. | 1.4p |
+| Interaktiivne ehk rakendusesisene abiinfo | 3. | 1.4p |
 | Veebilehel sisu esitamine kaardil | 4. | 4.8p |
 | SSL kasutamine | 5. | 10.8p |
 | **Kokku** | | 37.6p |
@@ -42,3 +43,8 @@ About lehel esitatakse kaardil J.Liivi 2 asukohta.
 ### SSL kasutamine
 
 Vaata kontrollimiseks tähelepanelikult testkeskkonna URLi.
+
+### Interaktiivne ehk rakendusesisene abiinfo
+
+Registreerimisel antakse abiinfot, kui kasutaja sisestatud passwordid ei matchi või selle nimega kastutaja on juba olemas.
+Ruumiga liitumisel antakse abiinfot, kui sellise ID'ga ruumi pole olemas või ID on vales vormingus.
