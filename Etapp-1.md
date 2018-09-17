@@ -12,7 +12,7 @@
 | Andmebaasi andmete esitamine  | 3. | 1.4p |
 | Javascript-ga lehel muudatuste tegemine | 3. | 1.4p |
 | Veebilehel sisu esitamine kaardil | 4. | 4.8p |
-| SSL kasutamine | 6. | 10.8p |
+| SSL kasutamine | 5. | 10.8p |
 
 ### XML-põhiste keelte kooskasutus
 
