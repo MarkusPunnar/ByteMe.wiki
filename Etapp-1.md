@@ -12,6 +12,7 @@
 | Andmebaasi andmete esitamine  | 3. | 1.4p |
 | Javascript-ga lehel muudatuste tegemine | 3. | 1.4p |
 | Veebilehel sisu esitamine kaardil | 4. | 4.8p |
+| SSL kasutamine | 6. | 10.8p |
 
 ### XML-põhiste keelte kooskasutus
 
@@ -36,3 +37,7 @@ Skript, mida jooksutatakse createroom.html lehel, on [siin](https://github.com/M
 ### Veebilehel sisu esitamine kaardil
 
 About lehel esitatakse kaardil J.Liivi 2 asukohta.
+
+### SSL kasutamine
+
+Vaata URLi to check ;)
