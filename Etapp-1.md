@@ -40,4 +40,4 @@ About lehel esitatakse kaardil J.Liivi 2 asukohta.
 
 ### SSL kasutamine
 
-Vaata URLi to check ;)
+Vaata kontrollimiseks tähelepanelikult testkeskkonna URLi.
