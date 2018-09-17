@@ -22,6 +22,12 @@ INSERT päringut sisaldavat koodi saab näha [siit](https://github.com/MarkusPun
 
 ### Agregeeritud andmete esitamine
 
+Päringut, kus on kasutatud COUNT(*), saab näha [siit](https://github.com/MarkusPunnar/ByteMe/blob/master/src/main/java/byteMe/services/RoomRepository.java#L9).
+
 ### Andmebaasi andmete esitamine
 
+SELECT päringut, kus on kasutatud JOINi, saab näha [siit](https://github.com/MarkusPunnar/ByteMe/blob/master/src/main/java/byteMe/services/RoomRepository.java#L18).
+
 ### Javascript-ga lehel muudatuste tegemine
+
+Skript, mida jooksutatakse createroom.html lehel, on [siin](https://github.com/MarkusPunnar/ByteMe/blob/master/src/main/resources/static/scripts/create.js).
