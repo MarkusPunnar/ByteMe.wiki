@@ -1,4 +1,4 @@
-# Etapp 1 plaanitavad võtted
+# Etapp 1 võtted
 
 | Võte  | Planeeritud etapp | Saadavad punktid|
 | ------------- | ------------- | ------------- |
