@@ -22,4 +22,4 @@ Skript, mis jookseb iga lehe laadimisel ning kontrollib, kas Bootstrap ning jQue
 
 ### Autentimine
 
-Lisaks tavalisele form loginile saab nüüd sisse logida ka Google abil. Nupp selleks on [sellel](https://dev.punnar.eu/login) lehel.
+Lisaks tavalisele form loginile saab nüüd sisse logida ka Google abil. Nupp selleks on [sellel](https://dev.punnar.eu/loginform) lehel.
