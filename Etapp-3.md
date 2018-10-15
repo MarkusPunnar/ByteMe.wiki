@@ -7,7 +7,7 @@
 | CDN failide test | 3. | 1p |
 | Autentimine | 4. | 3.6p |
 | Faililaadimisvorm | 3. | 1p |
-| **Kokku** | | 16.6p |
+| **Kokku** | | 17.6p |
 
 ### Otsingumootoritele optimeerimine
 
