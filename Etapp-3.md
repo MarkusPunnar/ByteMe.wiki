@@ -6,6 +6,7 @@
 | Külastajate statistika kogumine| 5.  | 8.4p |
 | CDN failide test | 3. | 1p |
 | Autentimine | 4. | 3.6p |
+| Faililaadimisvorm | 3. | 1p |
 | **Kokku** | | 16.6p |
 
 ### Otsingumootoritele optimeerimine
@@ -23,3 +24,7 @@ Skript, mis jookseb iga lehe laadimisel ning kontrollib, kas Bootstrap ning jQue
 ### Autentimine
 
 Lisaks tavalisele form loginile saab nüüd sisse logida ka Google abil. Nupp selleks on [sellel](https://dev.punnar.eu/loginform) lehel.
+
+### Faililaadimisvorm
+
+Ruumi küsimuse koostades saab falida faili, mida üles laadida. Controlleri meetod [siin.](https://github.com/MarkusPunnar/ByteMe/blob/master/src/main/java/byteMe/controllers/RoomStartupController.java#L40)
